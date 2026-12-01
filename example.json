@@ -1,0 +1,49 @@
+{
+  "request": {
+    "starting_cents": 1005,
+    "promotions": [
+      {
+        "code": "A",
+        "type": "percent",
+        "basis_points": 1000,
+        "minimum_cents": 1000
+      },
+      {
+        "code": "B",
+        "type": "fixed",
+        "cents": 200,
+        "minimum_cents": 1000
+      },
+      {
+        "code": "C",
+        "type": "fixed",
+        "cents": 1000,
+        "minimum_cents": 0
+      }
+    ]
+  },
+  "result": {
+    "final_cents": 0,
+    "total_savings_cents": 1005,
+    "steps": [
+      {
+        "code": "A",
+        "eligible": true,
+        "savings_cents": 101,
+        "remaining_cents": 904
+      },
+      {
+        "code": "B",
+        "eligible": false,
+        "savings_cents": 0,
+        "remaining_cents": 904
+      },
+      {
+        "code": "C",
+        "eligible": true,
+        "savings_cents": 904,
+        "remaining_cents": 0
+      }
+    ]
+  }
+}
